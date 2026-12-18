@@ -2,7 +2,7 @@
 
 <sup> X & Faceit links survive renames by using API IDs </sup>
 
-| Player Name | Nationality | Legal Name | X/Twitter | Faceit | SteamID64 | Ban Length | Unban Date |
+| Player Name² | Nationality² | Legal Name¹ | X/Twitter | Faceit | SteamID64³ | Ban Length | Unban Date |
 | - | :-: | - | - | - | - | - | - |
 | haizakz921 | Venezuela | Haiber Zabaleta | [Link](https://www.x.com/i/user/1579892443570372611) | [Link](https://www.faceit.com/users/eb82ad3d-e383-42ba-868d-3dcfa3a91933) | 76561199591360032 | 2 Years | December 13th, 2028 |
 | StaRRRk | Venezuela | Everson Gonzalez | [Link](https://www.x.com/i/user/1541127374498156545) | [Link](https://www.faceit.com/users/77f8c4c2-47df-4452-b5e4-ea22388c9eaf) | 76561197966860115 | 2 Years | December 13th, 2028 |
@@ -17,3 +17,8 @@
 | vanilla | Mexico | Francisco M. | [Link](https://www.x.com/i/user/1838484426038407168) | [Link](https://www.faceit.com/users/693c6339-7739-4fe6-beec-1cdda2669146) | 76561199234547306 | 2 Years | December 18th, 2028 |
 | Jardani | Venezuela | Marcos Contreras | [Link](https://www.x.com/i/user/2363281265) | [Link](https://www.faceit.com/users/2e534be2-7850-4ac4-be22-40c3536672ec) | 76561198082450688 | 2 Years | December 18th, 2028 |
 | KOT3 | Colombia | Sebastián Mejía | N/A | [Link](https://www.faceit.com/users/7ab152ec-898e-4ae1-9f89-c397a140e7d6) | 76561198250012386 | 2 Years | December 18th, 2028 |
+
+
+1. Information from HLTV
+2. Information from HLTV then Faceit
+3. Information from Faceit
