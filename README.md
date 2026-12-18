@@ -2,7 +2,7 @@
 
 <sup> X & Faceit links survive renames by using API IDs </sup>
 
-| Player Name² | Nationality² | Legal Name¹ | X/Twitter | Faceit | SteamID64³ | Ban Length | Unban Date |
+| Player Name² | Nationality² | Legal Name¹ | X/Twitter² | Faceit | SteamID64³ | Ban Length | Unban Date |
 | - | :-: | - | - | - | - | - | - |
 | haizakz921 | Venezuela | Haiber Zabaleta | [Link](https://www.x.com/i/user/1579892443570372611) | [Link](https://www.faceit.com/users/eb82ad3d-e383-42ba-868d-3dcfa3a91933) | 76561199591360032 | 2 Years | December 13th, 2028 |
 | StaRRRk | Venezuela | Everson Gonzalez | [Link](https://www.x.com/i/user/1541127374498156545) | [Link](https://www.faceit.com/users/77f8c4c2-47df-4452-b5e4-ea22388c9eaf) | 76561197966860115 | 2 Years | December 13th, 2028 |
