@@ -16,3 +16,4 @@
 | JSC | Johan Cadavid | N/A | [Link](faceit.com/users/82234f4d-7295-4366-8a68-be3179206880) | 76561198281109987 | Permanent | N/A |
 | vanilla | Francisco M. | [Link](https://www.x.com/i/user/1838484426038407168) | [Link](https://www.faceit.com/users/693c6339-7739-4fe6-beec-1cdda2669146) | 76561199234547306 | 2 Years | December 18th, 2028 |
 | Jardani | Marcos Contreras | [Link](https://www.x.com/i/user/2363281265) | [Link](https://www.faceit.com/users/2e534be2-7850-4ac4-be22-40c3536672ec) | 76561198082450688 | 2 Years | December 18th, 2028 |
+| KOT3 | Sebastián Mejía | N/A | [Link](https://www.faceit.com/users/7ab152ec-898e-4ae1-9f89-c397a140e7d6) | 76561198250012386 | 2 Years | December 18th, 2028 |
