@@ -19,6 +19,7 @@
 | KOT3 | Colombia | Sebastián Mejía | N/A | [Link](https://www.faceit.com/users/7ab152ec-898e-4ae1-9f89-c397a140e7d6) | 76561198250012386 | 2 Years | December 18th, 2028 |
 
 
+## Footnotes
 1. Information from HLTV
 2. Information from HLTV then Faceit
 3. Information from Faceit
