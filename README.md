@@ -1,4 +1,4 @@
-# Crossfire-Banned-Players
+# Crossfire Banned Players
 
 <sup> X & Faceit links survive renames by using API IDs </sup>
 
